@@ -10,8 +10,7 @@ other games are in
 |---|---|---|---|---|
 | GoldenEye 007 | [GoldenEye 007 HD 2025.12.30](https://github.com/GhostlyDark/GoldenEye-007-HD) | intermissionfb | 113 MB | 144 MB |
 
-The pack is still a work in progress: some textures are the game's own. Its
-author's notes are in [`credits`](credits). The textures are the same as in the
+The pack is still a work in progress. Its author's notes are in [`credits`](credits). The textures are the same as in the
 original pack: only the way they are stored changes, so they take less room.
 
 To use it on a computer or in another emulator, get it from its author's page:
