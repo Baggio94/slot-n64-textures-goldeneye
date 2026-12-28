@@ -1,0 +1,35 @@
+{
+ "version": 1,
+ "packs": [
+  {
+   "ident": "GOLDENEYE",
+   "title": "GoldenEye 007 HD",
+   "author": "intermissionfb",
+   "version": "2025.12.30",
+   "file": "GOLDENEYE_HIRESTEXTURES.hts",
+   "url": "https://github.com/Baggio94/slot-n64-textures-goldeneye/releases/download/goldeneye-007-hd-2025.12.30/goldeneye-007-hd-2025.12.30.zst",
+   "size": 143581155,
+   "block": 8388608,
+   "blocks": [
+    2832110,
+    754218,
+    1296068,
+    593861,
+    6896698,
+    8350764,
+    8310716,
+    8337792,
+    8349389,
+    8314546,
+    8325433,
+    8371679,
+    8339121,
+    8326897,
+    8252547,
+    8311005,
+    8167146,
+    928470
+   ]
+  }
+ ]
+}

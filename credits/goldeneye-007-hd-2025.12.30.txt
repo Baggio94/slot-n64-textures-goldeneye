@@ -1,0 +1,18 @@
+Author: intermissionfb
+v2025.12.30
+Progression: WIP
+
+Website:
+https://evilgames.eu/texture-packs/ge007-hd.htm
+
+GitHub:
+https://github.com/GhostlyDark/GoldenEye-007-HD
+
+
+
+================
+= Contributors =
+================
+
+intermissionfb (main creator)
+GhostlyDark (font textures, technical assistance)
